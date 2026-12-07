@@ -1,2 +1,11 @@
-# homebrew-tap
-Homebrew tap for go-fast's gofast command (macOS)
+# AOShei/homebrew-tap
+
+Homebrew casks for macOS.
+
+```
+brew install AOShei/tap/gofast
+```
+
+`gofast` reads documents of many formats (PDF, Word, Excel, PowerPoint, OpenDocument, email, HTML, XML and more) into one model of text, tables and the places they came from. Its source, documentation and releases are at [AOShei/go-fast](https://github.com/AOShei/go-fast).
+
+The casks in `Casks/` are written by go-fast's release workflow, from each tagged release; do not edit them here. The binaries are not signed by Apple yet: the cask removes the quarantine mark macOS puts on downloads, so that macOS runs `gofast`.
